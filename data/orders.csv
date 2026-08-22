@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,order_date,quantity
+1001,1,101,2026-08-10,1
+1002,2,102,2026-08-11,2
+1003,3,103,2026-08-12,1
